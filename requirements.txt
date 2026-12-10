@@ -1,4 +1,6 @@
-pyrtlsdr>=0.2.93
+# 0.5.0 requires rtlsdr_set_dithering, which the tested RTL-SDR Blog V4
+# librtlsdr fork does not export. 0.3.0 is verified on the Nova/V4 stack.
+pyrtlsdr==0.3.0
 numpy>=1.24.0,<2.0.0
 scipy>=1.9.0
 scikit-learn>=1.2.0

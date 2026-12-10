@@ -138,6 +138,7 @@ celerybeat.pid
 .env
 .envrc
 .venv
+.venv-qex/
 env/
 venv/
 ENV/
@@ -219,3 +220,23 @@ datasets_validated/
 # Temporary signal captures
 captures/
 tmp/
+
+# QEX V3 local review intermediates and unpublished manuscript files
+docs/qex_v3/MANUSCRIPT_V3_TEXT.txt
+docs/qex_v3/MANUSCRIPT_V3_FINAL_TEXT.txt
+docs/qex_v3/RTL_ML_QEX_V3_REVISED.docx
+docs/qex_v3/RTL_ML_QEX_V3_REVISED.pdf
+docs/qex_v3/RTL_ML_QEX_V3_REVISED_PRE_*.pdf
+docs/qex_v3/RTL_ML_QEX_V3_REVISED_FINAL.docx
+docs/qex_v3/RTL_ML_QEX_V3_REVISED_FINAL.pdf
+output/pdf/RTL_ML_QEX_V3_REVISED.pdf
+output/pdf/RTL_ML_QEX_V3_REVISED_PRE_*.pdf
+output/pdf/RTL_ML_QEX_V3_REVISED_FINAL.pdf
+
+# Unpublished QEX manuscript, submission contact data, figure package, and
+# editor-facing evidence bundle. These remain local until an explicit,
+# manuscript-free, PII-free release is approved.
+private_submission/
+
+# Raw-IQ neural checkpoints are reproducible local benchmark products.
+experiments/qex_v3/radioml2018_cnn*/compact_iq_cnn_state.pt

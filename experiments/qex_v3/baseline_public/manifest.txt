@@ -1,0 +1,51 @@
+started_at=2026-07-22T16:23:11-07:00
+hostname=debian-nova
+git_head=972eb184aa300ee5ae3250e040f50a8896433b51
+git_branch=qex-v3
+dataset_path=/home/debian/rtl-ml/datasets_validated
+dataset_files=800
+dataset_bytes=6573686000
+Python 3.11.2
+anyio==4.14.2
+certifi==2026.7.22
+click==8.4.2
+contourpy==1.3.3
+cycler==0.12.1
+filelock==3.32.0
+fonttools==4.63.0
+fsspec==2026.6.0
+h11==0.16.0
+hf-xet==1.5.2
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.24.0
+idna==3.18
+iniconfig==2.3.0
+joblib==1.5.3
+kiwisolver==1.5.0
+matplotlib==3.11.1
+narwhals==2.24.0
+numpy==1.26.4
+packaging==26.2
+pillow==12.3.0
+pluggy==1.6.0
+Pygments==2.20.0
+pyparsing==3.3.2
+pyrtlsdr==0.5.0
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+PyYAML==6.0.3
+scikit-learn==1.9.0
+scipy==1.17.1
+six==1.17.0
+threadpoolctl==3.6.0
+tqdm==4.69.0
+typing_extensions==4.16.0
+finished_at=2026-07-22T16:25:48-07:00
+elapsed_seconds=157
+exit_code=0
+4355d56e3350ba4a2e3a0a3b56953a51d560e9e32b725e818d3b3f7d2043d2b5  rtl_classifier_validated.pkl
+## qex-v3
+?? datasets_validated
+?? experiments/
+?? rtl_classifier_validated.pkl

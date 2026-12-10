@@ -1,0 +1,6 @@
+# Exact environment used for the Windows RadioML 2018.01A comparison.
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.0
+h5py==3.16.0
+pytest==9.1.1
